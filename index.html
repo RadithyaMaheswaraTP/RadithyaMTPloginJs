@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginJS</title>
+</head>
+
+<body>
+    <div>
+        <form id="loginForm">
+            <h1>Login</h1>
+            <div>
+                <p>Username :</p>
+                <input type="text" placeholder="username" id="user">
+            </div>
+
+            <div>
+                <p>Password : </p>
+                <input type="password" placeholder="password" id="mypassword">
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <script>
+
+        const Username = "Radithya MTP";
+        const Password = "dithz1";
+
+        const form = document.getElementById("loginForm");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const username = document.getElementById("user").value;
+            const password = document.getElementById("mypassword").value;
+
+            if (username === Username && password === Password) {
+                alert("Login Berhasil");
+            } else {
+                alert("Login Gagal");
+            }
+        });
+    </script>
+
+    <style>
+        /* 1. Mengatur tampilan dasar body agar form berada di tengah */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* 2. Mendesain kotak form login */
+        #loginForm {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        /* 3. Merapikan teks label */
+        #loginForm p {
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* 4. Mendesain input field */
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+            /* Agar padding tidak merusak lebar input */
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #007bff;
+        }
+
+        /* 5. Mendesain tombol login */
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</body>
+
+</html>
